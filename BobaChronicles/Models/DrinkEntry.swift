@@ -7,7 +7,8 @@ final class DrinkEntry {
     var date: Date = Date()
     var drink: DrinkType?
     var specialtyName: String?
-    var temp: Temperature = Temperature.iced
+    var temp: Temperature = Temperature.cold
+    var isBlended: Bool = false
     var iceLevel: IceLevel = IceLevel.regular
     var shop: Shop?
     var toppings: [EntryTopping]? = []

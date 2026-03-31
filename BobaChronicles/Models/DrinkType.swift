@@ -12,9 +12,12 @@ final class DrinkType {
     var isDefault: Bool = false
     var isArchived: Bool = false
 
-    /// Display name for the milk variant in pickers (e.g. "Jasmine Milk Tea")
+    /// Display name for the milk variant (e.g. "Jasmine Tea" → "Jasmine Milk Tea")
     var milkVariantName: String {
-        "\(name) Milk Tea"
+        if let range = name.range(of: " Tea", options: .backwards) {
+            return name.replacingCharacters(in: range, with: " Milk Tea")
+        }
+        return "\(name) with Milk"
     }
 
     init(

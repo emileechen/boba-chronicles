@@ -1,7 +1,7 @@
 import Foundation
 
 enum Temperature: String, Codable, CaseIterable {
-    case iced
+    case cold
     case hot
 }
 
@@ -23,6 +23,7 @@ enum Dairy: String, Codable, CaseIterable {
 }
 
 enum DrinkSize: String, Codable, CaseIterable {
+    case oneSize
     case small
     case medium
     case large
